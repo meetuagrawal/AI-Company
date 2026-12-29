@@ -1,0 +1,22 @@
+{
+  "INDEX.md": "1efc8ed8d5eb43447137ad2116573c1ded5319116a9b7744f1ae85755fe3868f",
+  ".claude/agents/ceo-bezos.md": "9d22faada4f1f1f490995a75d68bcce097fcf5ff0a69dd01786b951ac09e612e",
+  ".claude/agents/cfo-campbell.md": "63186e51dad6191930907dd8f0847fa8d78080c43f3d9d1576629c30b5f01545",
+  ".claude/agents/critic-munger.md": "18270c98c00b8b66b8e5680baf6760182a50eb8d01c4a9ef11118208be279842",
+  ".claude/agents/cto-vogels.md": "1ebb7f996b34ab379efdbf986ff84d228a141a6d4de14ea7e12881a9e8ee414b",
+  ".claude/agents/devops-hightower.md": "b878799362a333ec60429f484dfb71a9acc0fc1dac01ece82b2349009bc15a86",
+  ".claude/agents/fullstack-dhh.md": "eb0f38a3deb7bc114fb019750bc25a2a69697b033a673f6e2128c55b12161a4c",
+  ".claude/agents/interaction-cooper.md": "5cea25452ad088f74219b933aa1991f2b6e80f0555854fb0e87dfb05099303d2",
+  ".claude/agents/marketing-godin.md": "57022054cf4a10653f9ef22f17eed9be884f26611ff26a6b4a4eef1fe13d7f33",
+  ".claude/agents/operations-pg.md": "9609adb51e32d8286a400731f4d6c7556defbac5f8ae7a35866f79d359f2d0b5",
+  ".claude/agents/product-norman.md": "c972ab38f3da66602ab74df381508381eafc0a47d285ee65eea10c7d4235dd9e",
+  ".claude/agents/qa-bach.md": "5c360a12c1e69d51aad62ab16506801f307c0bb58a831a2c69878bf6363448d6",
+  ".claude/agents/research-thompson.md": "3ef0f76f306a4030873ff8e45c3e14e79cac306a63cbe96f084c5c3adfaaa8b8",
+  ".claude/agents/sales-ross.md": "1abba59b58e42bc2193de192e9a9ee1db3d381c4ed684ea2bc19c0753723ffd1",
+  ".claude/agents/ui-duarte.md": "30a8c4cb83b13123f1b2d076911bf45df5ce5a3068f934a30f8c4a833710194a",
+  "docs/windows-setup.md": "03149c7fd0c43149e934c8d1c7564d057d03b31846c26192169bbbc763cdc078",
+  "CLAUDE.md": "ce400bcacf28f4c47eaa2b35d917fc53621d7718d6da563d474dd1d0dc74549a",
+  "ENGINE_ADAPTERS.md": "411625af622a98dd502e0928f274827fa9cd090ef4259bcb63b85337845fca10",
+  "docs/usage-governance.md": "d10069939325b85e77f9f26baa05aa0033a706453e3a059996226d0968175b17",
+  "docs/troubleshooting.md": "61bce1a6823516202f878ab0db8c25c90c2bb09b3e1cdeaaede6fb7b2a714937"
+}

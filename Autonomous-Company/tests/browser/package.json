@@ -1,0 +1,17 @@
+{
+  "name": "autonomous-company-dashboard-smoke",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "engines": {
+    "node": ">=24.11.1 <25",
+    "pnpm": "12.16.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "playwright": "1.65.1"
+  },
+  "packageManager": "pnpm@12.16.1"
+}

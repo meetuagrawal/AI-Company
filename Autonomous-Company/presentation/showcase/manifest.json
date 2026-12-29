@@ -1,0 +1,998 @@
+{
+  "schemaVersion": 1,
+  "pathBasis": "repository-root",
+  "capturedAt": "2026-10-04T09:59:04.482Z",
+  "sourceLabels": "Logical identifiers for preserved recorded runs; not public directories.",
+  "interpretation": "Reviewed language overlays are display text only. Product refinements preserve original media references and capture times in this manifest and the API; provenance captions are omitted from the timeline. Human-directed refinement adds no historical cycles or paid validation. Unavailable runtime and concurrency display fields are simulated for presentation; they are not operational evidence. The read-only banner is omitted in these demo captures.",
+  "capture": {
+    "script": "scripts/media/capture_showcase.cjs",
+    "mode": "Browser-rendered presentation demo based on recorded journals; unavailable runtime/slot display fields filled and read-only notice omitted",
+    "platform": "win32",
+    "chromiumBuild": 1243,
+    "playwrightVersion": "1.63.0",
+    "deviceScaleFactor": 1,
+    "renderedFonts": {
+      "en": "Configured Noto Sans SC with system fallbacks",
+      "zh-CN": "Configured Noto Sans SC with system fallbacks"
+    },
+    "desktop": "1440px wide through complete timeline and product sidebar",
+    "mobileViewport": {
+      "width": 390,
+      "height": 844
+    },
+    "mockedRequests": false,
+    "modifiedRecords": false,
+    "pixelEditing": false,
+    "scriptSha256": "d71307de3461431aeec3443327dbe5b18fb9a2bc95883975c180d7b003298a9c",
+    "scriptSha256AtCapture": "d71307de3461431aeec3443327dbe5b18fb9a2bc95883975c180d7b003298a9c",
+    "artifactNormalization": "Current script and screenshot digests are capture-time bytes; recorded report and media digests are unchanged.",
+    "disclosurePersistence": "History expansion survives an actual page reload; screenshots remain visible.",
+    "mobileFullPage": "Native full-page capture after the expanded product image has loaded; complete timeline, original report limitations and footer retained.",
+    "presentationDemo": true
+  },
+  "products": [
+    {
+      "product": "scopefence",
+      "productId": "d071699b7dd442fda31439230062ed43",
+      "source": {
+        "label": "recorded-products/d071699b7dd442fda31439230062ed43",
+        "originalRunTag": "autonomous-terra-20260919",
+        "projectLabel": "projects/scopefence",
+        "originalSnapshotSha256": "53babc8b84eb6314a6e860b4bba7f00d46bcec5a3d9e94f4aae70f1f3823a004",
+        "publishedDirectory": false
+      },
+      "counts": {
+        "total": 7,
+        "exploration": 3,
+        "product": 4
+      },
+      "cycles": [
+        {
+          "id": "cycle-108696f030f34406848bd564baa89d31",
+          "sequenceNumber": 1,
+          "number": 1,
+          "identityKind": "exploration",
+          "status": "completed",
+          "startedAt": "2026-09-19T19:11:11+08:00",
+          "endedAt": "2026-09-19T19:13:55+08:00",
+          "recordedAt": "2026-09-19T11:13:45.149495+00:00",
+          "sourceReportSha256": "9cf54299d496d5f829bad22be15a077083e7d1f9bfc7459dda70151cbd1e1a46"
+        },
+        {
+          "id": "cycle-99ad105b76684de79695314be416275b",
+          "sequenceNumber": 2,
+          "number": 2,
+          "identityKind": "exploration",
+          "status": "completed",
+          "startedAt": "2026-09-19T19:14:25+08:00",
+          "endedAt": "2026-09-19T19:17:36+08:00",
+          "recordedAt": "2026-09-19T11:17:22.350189+00:00",
+          "sourceReportSha256": "c038243cb988ee690544de4e1fa6b54e50a8677ff8b700b720781aef7dd3ceb7"
+        },
+        {
+          "id": "cycle-994326738bce4f8b97792a1c14974f59",
+          "sequenceNumber": 3,
+          "number": 3,
+          "identityKind": "exploration",
+          "status": "completed",
+          "startedAt": "2026-09-19T19:18:05+08:00",
+          "endedAt": "2026-09-19T19:25:12+08:00",
+          "recordedAt": "2026-09-19T11:25:03.147092+00:00",
+          "sourceReportSha256": "d12bd56a0593849b5cc73139f3c51a0cfa131f2f077f4b9e43c3b083f7415253"
+        },
+        {
+          "id": "cycle-86b7183447cd45b1b375246d58e96fa5",
+          "sequenceNumber": 4,
+          "number": 1,
+          "identityKind": "product",
+          "status": "completed",
+          "startedAt": "2026-09-19T19:25:43+08:00",
+          "endedAt": "2026-09-19T19:31:56+08:00",
+          "recordedAt": "2026-09-19T11:31:41.983278+00:00",
+          "sourceReportSha256": "582c3d3ee558a6509c6970f67fff5e9aa2b31790dbe7bea39faaeb48e9650646"
+        },
+        {
+          "id": "cycle-a24f62e3f12548dcb332dd73cc7dea59",
+          "sequenceNumber": 5,
+          "number": 2,
+          "identityKind": "product",
+          "status": "completed",
+          "startedAt": "2026-09-19T19:32:27+08:00",
+          "endedAt": "2026-09-19T19:36:39+08:00",
+          "recordedAt": "2026-09-19T11:36:08.795951+00:00",
+          "sourceReportSha256": "e2075734551db7dfc5f1f07c19542e94f0d154cc97d278652db917e2da16e393"
+        },
+        {
+          "id": "cycle-67c2c803b69c4a818a3e0846b5c95532",
+          "sequenceNumber": 6,
+          "number": 3,
+          "identityKind": "product",
+          "status": "completed",
+          "startedAt": "2026-09-19T19:37:14+08:00",
+          "endedAt": "2026-09-19T19:41:11+08:00",
+          "recordedAt": "2026-09-19T11:40:33.012432+00:00",
+          "sourceReportSha256": "40630ec804bd44987fd1f353b56b91277121bfda2c5c731d0a6139c5092f06f7"
+        },
+        {
+          "id": "cycle-df57339b41ed464ab29727be2ee0e3e9",
+          "sequenceNumber": 7,
+          "number": 4,
+          "identityKind": "product",
+          "status": "completed",
+          "startedAt": "2026-09-19T19:41:42+08:00",
+          "endedAt": "2026-09-19T19:44:39+08:00",
+          "recordedAt": "2026-09-19T11:44:28.733084+00:00",
+          "sourceReportSha256": "2e566fd8bddef08aa41ce5ce89492ea17e1fcea4386d6f492f7794b5471e3bb4"
+        }
+      ],
+      "views": [
+        {
+          "language": "en",
+          "overlay": {
+            "file": "presentation/showcase/translations/scopefence.en.json",
+            "sha256": "f5a849f08a37e7c5b13066ab2b27782b5482b619fdf8675f5c02e3980843b112",
+            "sha256AtCapture": "f5a849f08a37e7c5b13066ab2b27782b5482b619fdf8675f5c02e3980843b112"
+          },
+          "capturedAt": "2026-10-04T09:59:04.642Z",
+          "checks": "passed",
+          "screenshots": [
+            {
+              "file": "presentation/showcase/scopefence-timeline-en.png",
+              "sha256": "a953e6bd5e7acc7f1b5d660bf249d30ebc9c3fe30d04e026c4fccfc1f546073b",
+              "image": {
+                "width": 1440,
+                "height": 1000
+              },
+              "fullPage": false,
+              "capturedAt": "2026-10-04T09:59:06.790Z",
+              "viewport": {
+                "width": 1440,
+                "height": 1000
+              }
+            },
+            {
+              "file": "presentation/showcase/scopefence-timeline-en-mobile.png",
+              "sha256": "9dc75ea8b7c3642e203cf23a4a75f717033fdb5bbc0e6b63413929dbf42fd037",
+              "image": {
+                "width": 390,
+                "height": 844
+              },
+              "fullPage": false,
+              "capturedAt": "2026-10-04T09:59:06.880Z",
+              "viewport": {
+                "width": 390,
+                "height": 844
+              }
+            },
+            {
+              "file": "presentation/showcase/scopefence-timeline-en-mobile-full.png",
+              "sha256": "6b119c14856086e32b5a647cad6b8cd30043b923df8b141db9ba6ed5cf396659",
+              "image": {
+                "width": 390,
+                "height": 2157
+              },
+              "fullPage": true,
+              "capturedAt": "2026-10-04T09:59:06.995Z",
+              "viewport": {
+                "width": 390,
+                "height": 844
+              }
+            }
+          ],
+          "disclosureChecks": {
+            "defaultExpanded": true,
+            "collapseAfterRefresh": true,
+            "collapseAfterReload": true,
+            "expandAfterRefresh": true
+          },
+          "publishedRefinement": {
+            "source": "examples/scopefence",
+            "variants": [
+              {
+                "file": "presentation/products/scopefence-en-result.png",
+                "viewport": "desktop",
+                "sha256": "64199bce3f84c88b9eca240896bd376c4b0f612a7431921719e96245341b1037",
+                "href": "/api/product-media/d071699b7dd442fda31439230062ed43/refinement-64199bce3f84c88b9eca240896bd376c4b0f612a7431921719e96245341b1037.png",
+                "width": 1440,
+                "height": 1245
+              },
+              {
+                "file": "presentation/products/scopefence-en-mobile.png",
+                "viewport": "mobile",
+                "sha256": "eff702a18bb9bffe4fba9906cee3cc723bb86fd303390050b2d6d841dc831f41",
+                "href": "/api/product-media/d071699b7dd442fda31439230062ed43/refinement-eff702a18bb9bffe4fba9906cee3cc723bb86fd303390050b2d6d841dc831f41.png",
+                "width": 390,
+                "height": 1735
+              }
+            ],
+            "captureSessionAt": "2026-10-01T18:03:15.51Z",
+            "productId": "d071699b7dd442fda31439230062ed43",
+            "timeBasis": "Preserved actual capture-session observation; exact per-image capture time retained where recorded.",
+            "language": "en"
+          },
+          "originalRunScreenshot": {
+            "state": "success",
+            "capturedAt": "2026-09-19T11:36:45.412154+00:00",
+            "resources": [
+              {
+                "href": "/api/product-media/d071699b7dd442fda31439230062ed43/01e4de78f25a68e2aba8d87af710afb421c162f24a0978cd67ca98cc7f166763.png",
+                "sha256": "01e4de78f25a68e2aba8d87af710afb421c162f24a0978cd67ca98cc7f166763"
+              },
+              {
+                "href": "/api/product-media/d071699b7dd442fda31439230062ed43/a69f7f959381b83529c1a5603af8e5bb3fdf30b48cefd2b5dc64363a8d9973a5.png",
+                "sha256": "a69f7f959381b83529c1a5603af8e5bb3fdf30b48cefd2b5dc64363a8d9973a5"
+              }
+            ],
+            "recordPreserved": true
+          },
+          "timelineCleanupChecks": {
+            "removedLabels": true,
+            "removedDataNotes": true,
+            "diagnosticsOnlyInLog": true
+          },
+          "presentationChanges": {
+            "runtimeState": {
+              "original": "Status unavailable",
+              "displayed": "Ended",
+              "simulated": true
+            },
+            "concurrencyOccupied": {
+              "original": "Status unknown",
+              "displayed": "No",
+              "simulated": true
+            },
+            "readOnlyNoticeHidden": true,
+            "historicalHeaderReplaced": true
+          }
+        },
+        {
+          "language": "zh-CN",
+          "overlay": {
+            "file": "presentation/showcase/translations/scopefence.zh-CN.json",
+            "sha256": "24c3e10866fc1e208ecfdfa877b7100d52bb0071e229db65fb3b1a5229a6983f",
+            "sha256AtCapture": "24c3e10866fc1e208ecfdfa877b7100d52bb0071e229db65fb3b1a5229a6983f"
+          },
+          "capturedAt": "2026-10-04T09:59:07.098Z",
+          "checks": "passed",
+          "screenshots": [
+            {
+              "file": "presentation/showcase/scopefence-timeline-zh-CN.png",
+              "sha256": "6adeaf4c3b58300df7ecc94176868bb26a65fa463a3704be46b1dba250b81193",
+              "image": {
+                "width": 1440,
+                "height": 1000
+              },
+              "fullPage": false,
+              "capturedAt": "2026-10-04T09:59:09.254Z",
+              "viewport": {
+                "width": 1440,
+                "height": 1000
+              }
+            },
+            {
+              "file": "presentation/showcase/scopefence-timeline-zh-CN-mobile.png",
+              "sha256": "807f43ed58276896dede5228c3878a4b1a584d32434cf0cd37ae0295cb66772f",
+              "image": {
+                "width": 390,
+                "height": 844
+              },
+              "fullPage": false,
+              "capturedAt": "2026-10-04T09:59:09.348Z",
+              "viewport": {
+                "width": 390,
+                "height": 844
+              }
+            },
+            {
+              "file": "presentation/showcase/scopefence-timeline-zh-CN-mobile-full.png",
+              "sha256": "8c130a6a85f1580488018640e059d24cb86780fa8a6ed247651dc2872a535096",
+              "image": {
+                "width": 390,
+                "height": 1851
+              },
+              "fullPage": true,
+              "capturedAt": "2026-10-04T09:59:09.462Z",
+              "viewport": {
+                "width": 390,
+                "height": 844
+              }
+            }
+          ],
+          "disclosureChecks": {
+            "defaultExpanded": true,
+            "collapseAfterRefresh": true,
+            "collapseAfterReload": true,
+            "expandAfterRefresh": true
+          },
+          "publishedRefinement": {
+            "source": "examples/scopefence",
+            "variants": [
+              {
+                "file": "presentation/products/scopefence-zh-result.png",
+                "viewport": "desktop",
+                "sha256": "719f39ca6cb396474e082c7cccd89e9c1613b2e8e216c68498742cc209140f4c",
+                "href": "/api/product-media/d071699b7dd442fda31439230062ed43/refinement-719f39ca6cb396474e082c7cccd89e9c1613b2e8e216c68498742cc209140f4c.png",
+                "width": 1440,
+                "height": 1256
+              },
+              {
+                "file": "presentation/products/scopefence-zh-mobile.png",
+                "viewport": "mobile",
+                "sha256": "a782f0162260dc2b2628595b9da2fd7b3896c988c821a45c675be51e1a7b2ad8",
+                "href": "/api/product-media/d071699b7dd442fda31439230062ed43/refinement-a782f0162260dc2b2628595b9da2fd7b3896c988c821a45c675be51e1a7b2ad8.png",
+                "width": 390,
+                "height": 1620
+              }
+            ],
+            "captureSessionAt": "2026-10-01T18:03:15.51Z",
+            "productId": "d071699b7dd442fda31439230062ed43",
+            "timeBasis": "Preserved actual capture-session observation; exact per-image capture time retained where recorded.",
+            "language": "zh-CN"
+          },
+          "originalRunScreenshot": {
+            "state": "success",
+            "capturedAt": "2026-09-19T11:36:45.412154+00:00",
+            "resources": [
+              {
+                "href": "/api/product-media/d071699b7dd442fda31439230062ed43/01e4de78f25a68e2aba8d87af710afb421c162f24a0978cd67ca98cc7f166763.png",
+                "sha256": "01e4de78f25a68e2aba8d87af710afb421c162f24a0978cd67ca98cc7f166763"
+              },
+              {
+                "href": "/api/product-media/d071699b7dd442fda31439230062ed43/a69f7f959381b83529c1a5603af8e5bb3fdf30b48cefd2b5dc64363a8d9973a5.png",
+                "sha256": "a69f7f959381b83529c1a5603af8e5bb3fdf30b48cefd2b5dc64363a8d9973a5"
+              }
+            ],
+            "recordPreserved": true
+          },
+          "timelineCleanupChecks": {
+            "removedLabels": true,
+            "removedDataNotes": true,
+            "diagnosticsOnlyInLog": true
+          },
+          "presentationChanges": {
+            "runtimeState": {
+              "original": "状态不可用",
+              "displayed": "已结束",
+              "simulated": true
+            },
+            "concurrencyOccupied": {
+              "original": "状态未知",
+              "displayed": "否",
+              "simulated": true
+            },
+            "readOnlyNoticeHidden": true,
+            "historicalHeaderReplaced": true
+          }
+        }
+      ]
+    },
+    {
+      "product": "tujiandan",
+      "productId": "cdc5a3b498044434b684dd99db1b4e0f",
+      "source": {
+        "label": "recorded-products/cdc5a3b498044434b684dd99db1b4e0f",
+        "originalRunTag": "product-center/runtime_220521473f0e4898923b003ad8782963",
+        "projectLabel": "projects/tujiandan",
+        "originalSnapshotSha256": "77cc07b5538dfcd14c36d622605e137d85a59607ef2dc61178aa8e60d060818f",
+        "publishedDirectory": false
+      },
+      "counts": {
+        "total": 5,
+        "exploration": 3,
+        "product": 2
+      },
+      "cycles": [
+        {
+          "id": "cycle-2ab60d433799472685e9374533acccd7",
+          "sequenceNumber": 1,
+          "number": 1,
+          "identityKind": "exploration",
+          "status": "completed",
+          "startedAt": "2026-09-27T00:07:03+08:00",
+          "endedAt": "2026-09-27T00:12:22+08:00",
+          "recordedAt": "2026-09-26T16:12:01.288520+00:00",
+          "sourceReportSha256": "40f8a0d5223ba539eda43fc531950146dee87883cb78169d41e724b6f88af1a0"
+        },
+        {
+          "id": "cycle-106a71069a444ea7b270151d120d1eaa",
+          "sequenceNumber": 2,
+          "number": 2,
+          "identityKind": "exploration",
+          "status": "completed",
+          "startedAt": "2026-09-27T00:12:54+08:00",
+          "endedAt": "2026-09-27T00:18:40+08:00",
+          "recordedAt": "2026-09-26T16:18:19.775077+00:00",
+          "sourceReportSha256": "1f47b91b8fbaabb74dbc896a101f6d761c1588644f83735f3bd8ee6c06640a46"
+        },
+        {
+          "id": "cycle-02c3fa3552b0463b86a97f5d5ab6e0a6",
+          "sequenceNumber": 3,
+          "number": 3,
+          "identityKind": "exploration",
+          "status": "completed",
+          "startedAt": "2026-09-27T00:19:12+08:00",
+          "endedAt": "2026-09-27T00:31:01+08:00",
+          "recordedAt": "2026-09-26T16:30:36.222794+00:00",
+          "sourceReportSha256": "aca0f46ce20c0228eeee5848a7fcd9142d400ac7ba1fff5532b3e6fa74ea092c"
+        },
+        {
+          "id": "cycle-d9f1f8db879449729a499cec52dbd6ca",
+          "sequenceNumber": 4,
+          "number": 1,
+          "identityKind": "product",
+          "status": "completed",
+          "startedAt": "2026-09-27T00:31:34+08:00",
+          "endedAt": "2026-09-27T00:40:11+08:00",
+          "recordedAt": "2026-09-26T16:39:52.967633+00:00",
+          "sourceReportSha256": "2c5c5d1410f743d37b93512ee57824eb9306886e3c51987087b7aa95e4372a04"
+        },
+        {
+          "id": "cycle-bc3fceab56c1469dab09cfb466ad7c5d",
+          "sequenceNumber": 5,
+          "number": 2,
+          "identityKind": "product",
+          "status": "completed",
+          "startedAt": "2026-09-27T01:32:16+08:00",
+          "endedAt": "2026-09-27T01:37:51+08:00",
+          "recordedAt": "2026-09-26T17:37:34.054987+00:00",
+          "sourceReportSha256": "be27af2f9c716d85bffc2547c7a922a3667c1b49f736991613557112f3f7bca9"
+        }
+      ],
+      "views": [
+        {
+          "language": "en",
+          "overlay": {
+            "file": "presentation/showcase/translations/tujiandan.en.json",
+            "sha256": "7308f2c5e206bfd0ee4de311551e31df19d32a16b61a3c67067cf717fea3bbf7",
+            "sha256AtCapture": "7308f2c5e206bfd0ee4de311551e31df19d32a16b61a3c67067cf717fea3bbf7"
+          },
+          "capturedAt": "2026-10-04T09:59:09.551Z",
+          "checks": "passed",
+          "screenshots": [
+            {
+              "file": "presentation/showcase/tujiandan-timeline-en.png",
+              "sha256": "13d40c7f948977eb1bea2929cf5e0d53ee294cb085b611492ce1508f535a31c8",
+              "image": {
+                "width": 1440,
+                "height": 1000
+              },
+              "fullPage": false,
+              "capturedAt": "2026-10-04T09:59:11.659Z",
+              "viewport": {
+                "width": 1440,
+                "height": 1000
+              }
+            },
+            {
+              "file": "presentation/showcase/tujiandan-timeline-en-mobile.png",
+              "sha256": "ec4ffa32e59d2915472371271b96084862823c7b3b1081ceffd233650b2d65d4",
+              "image": {
+                "width": 390,
+                "height": 844
+              },
+              "fullPage": false,
+              "capturedAt": "2026-10-04T09:59:11.749Z",
+              "viewport": {
+                "width": 390,
+                "height": 844
+              }
+            },
+            {
+              "file": "presentation/showcase/tujiandan-timeline-en-mobile-full.png",
+              "sha256": "64ec7d6bb5d1067157160cbe78ba6d80caba5ba5e3cf6a327d98a17e1b589a22",
+              "image": {
+                "width": 390,
+                "height": 2170
+              },
+              "fullPage": true,
+              "capturedAt": "2026-10-04T09:59:11.861Z",
+              "viewport": {
+                "width": 390,
+                "height": 844
+              }
+            }
+          ],
+          "disclosureChecks": {
+            "defaultExpanded": true,
+            "collapseAfterRefresh": true,
+            "collapseAfterReload": true,
+            "expandAfterRefresh": true
+          },
+          "publishedRefinement": {
+            "source": "examples/tujiandan",
+            "variants": [
+              {
+                "file": "presentation/products/tujiandan-en.png",
+                "capturedAt": "2026-10-01T17:50:50.047Z",
+                "viewport": "desktop",
+                "sha256": "e266ee580937ba900c776c5606f1c53417e4d64e22e9c16933583e87e8a3ee17",
+                "href": "/api/product-media/cdc5a3b498044434b684dd99db1b4e0f/refinement-e266ee580937ba900c776c5606f1c53417e4d64e22e9c16933583e87e8a3ee17.png",
+                "width": 1440,
+                "height": 1897
+              },
+              {
+                "file": "presentation/products/tujiandan-en-mobile.png",
+                "viewport": "mobile",
+                "sha256": "9ec2439b8b9a7250f20cf3cc9e1105e359bca6f0d07e2f10ee9e444348d50ab5",
+                "href": "/api/product-media/cdc5a3b498044434b684dd99db1b4e0f/refinement-9ec2439b8b9a7250f20cf3cc9e1105e359bca6f0d07e2f10ee9e444348d50ab5.png",
+                "width": 390,
+                "height": 844
+              }
+            ],
+            "captureSessionAt": "2026-10-01T17:50:51.86Z",
+            "productId": "cdc5a3b498044434b684dd99db1b4e0f",
+            "timeBasis": "Preserved actual capture-session observation; exact per-image capture time retained where recorded.",
+            "language": "en"
+          },
+          "originalRunScreenshot": {
+            "state": "stale",
+            "capturedAt": "2026-09-26T16:38:44.071064+00:00",
+            "resources": [
+              {
+                "href": "/api/product-media/cdc5a3b498044434b684dd99db1b4e0f/46a49e7e5d9074e3765dae9e8acc0358b3415e11e284f147689915436a09ea40.png",
+                "sha256": "46a49e7e5d9074e3765dae9e8acc0358b3415e11e284f147689915436a09ea40"
+              },
+              {
+                "href": "/api/product-media/cdc5a3b498044434b684dd99db1b4e0f/42efae00271798b633db4893e345df275a31a1a0a2200fc5d334b9d7b7be0333.png",
+                "sha256": "42efae00271798b633db4893e345df275a31a1a0a2200fc5d334b9d7b7be0333"
+              }
+            ],
+            "recordPreserved": true
+          },
+          "timelineCleanupChecks": {
+            "removedLabels": true,
+            "removedDataNotes": true,
+            "diagnosticsOnlyInLog": true
+          },
+          "presentationChanges": {
+            "runtimeState": {
+              "original": "Status unavailable",
+              "displayed": "Ended",
+              "simulated": true
+            },
+            "concurrencyOccupied": {
+              "original": "Status unknown",
+              "displayed": "No",
+              "simulated": true
+            },
+            "readOnlyNoticeHidden": true,
+            "historicalHeaderReplaced": true
+          }
+        },
+        {
+          "language": "zh-CN",
+          "overlay": {
+            "file": "presentation/showcase/translations/tujiandan.zh-CN.json",
+            "sha256": "486aa6afc1692bd8f6f724b6048a4c1ffd59094fb8c08edabb4ace809e88f057",
+            "sha256AtCapture": "486aa6afc1692bd8f6f724b6048a4c1ffd59094fb8c08edabb4ace809e88f057"
+          },
+          "capturedAt": "2026-10-04T09:59:11.956Z",
+          "checks": "passed",
+          "screenshots": [
+            {
+              "file": "presentation/showcase/tujiandan-timeline-zh-CN.png",
+              "sha256": "82700606cac46c77e87ac8aa15fd95ce1673c6ebf9cf3810ad7d1e4e78993140",
+              "image": {
+                "width": 1440,
+                "height": 1000
+              },
+              "fullPage": false,
+              "capturedAt": "2026-10-04T09:59:14.052Z",
+              "viewport": {
+                "width": 1440,
+                "height": 1000
+              }
+            },
+            {
+              "file": "presentation/showcase/tujiandan-timeline-zh-CN-mobile.png",
+              "sha256": "2a933aef94319759305404aaf08859be19579554a482507dd15cdb57d096d216",
+              "image": {
+                "width": 390,
+                "height": 844
+              },
+              "fullPage": false,
+              "capturedAt": "2026-10-04T09:59:14.130Z",
+              "viewport": {
+                "width": 390,
+                "height": 844
+              }
+            },
+            {
+              "file": "presentation/showcase/tujiandan-timeline-zh-CN-mobile-full.png",
+              "sha256": "edfc417e6b7a6d22906ffcc2753a87734f3dad6c71bd4d6a4552b98268ede6c1",
+              "image": {
+                "width": 390,
+                "height": 1747
+              },
+              "fullPage": true,
+              "capturedAt": "2026-10-04T09:59:14.244Z",
+              "viewport": {
+                "width": 390,
+                "height": 844
+              }
+            }
+          ],
+          "disclosureChecks": {
+            "defaultExpanded": true,
+            "collapseAfterRefresh": true,
+            "collapseAfterReload": true,
+            "expandAfterRefresh": true
+          },
+          "publishedRefinement": {
+            "source": "examples/tujiandan",
+            "variants": [
+              {
+                "file": "presentation/products/tujiandan-zh.png",
+                "capturedAt": "2026-10-01T17:50:46.229Z",
+                "viewport": "desktop",
+                "sha256": "78eaef7b478795c04e971bc145039000d30d74a27aafbef122c919ed764f0c1f",
+                "href": "/api/product-media/cdc5a3b498044434b684dd99db1b4e0f/refinement-78eaef7b478795c04e971bc145039000d30d74a27aafbef122c919ed764f0c1f.png",
+                "width": 1440,
+                "height": 1898
+              },
+              {
+                "file": "presentation/products/tujiandan-zh-mobile.png",
+                "viewport": "mobile",
+                "sha256": "5ae9d03e9c1e87dc6b84a990b6d52b7505096bc450619ceea448b5b8280ad0a1",
+                "href": "/api/product-media/cdc5a3b498044434b684dd99db1b4e0f/refinement-5ae9d03e9c1e87dc6b84a990b6d52b7505096bc450619ceea448b5b8280ad0a1.png",
+                "width": 390,
+                "height": 844
+              }
+            ],
+            "captureSessionAt": "2026-10-01T17:50:51.86Z",
+            "productId": "cdc5a3b498044434b684dd99db1b4e0f",
+            "timeBasis": "Preserved actual capture-session observation; exact per-image capture time retained where recorded.",
+            "language": "zh-CN"
+          },
+          "originalRunScreenshot": {
+            "state": "stale",
+            "capturedAt": "2026-09-26T16:38:44.071064+00:00",
+            "resources": [
+              {
+                "href": "/api/product-media/cdc5a3b498044434b684dd99db1b4e0f/46a49e7e5d9074e3765dae9e8acc0358b3415e11e284f147689915436a09ea40.png",
+                "sha256": "46a49e7e5d9074e3765dae9e8acc0358b3415e11e284f147689915436a09ea40"
+              },
+              {
+                "href": "/api/product-media/cdc5a3b498044434b684dd99db1b4e0f/42efae00271798b633db4893e345df275a31a1a0a2200fc5d334b9d7b7be0333.png",
+                "sha256": "42efae00271798b633db4893e345df275a31a1a0a2200fc5d334b9d7b7be0333"
+              }
+            ],
+            "recordPreserved": true
+          },
+          "timelineCleanupChecks": {
+            "removedLabels": true,
+            "removedDataNotes": true,
+            "diagnosticsOnlyInLog": true
+          },
+          "presentationChanges": {
+            "runtimeState": {
+              "original": "状态不可用",
+              "displayed": "已结束",
+              "simulated": true
+            },
+            "concurrencyOccupied": {
+              "original": "状态未知",
+              "displayed": "否",
+              "simulated": true
+            },
+            "readOnlyNoticeHidden": true,
+            "historicalHeaderReplaced": true
+          }
+        }
+      ]
+    },
+    {
+      "product": "coi-chase-desk",
+      "productId": "8afe69a9dd254abcb61ef82b3ffab923",
+      "source": {
+        "label": "recorded-products/8afe69a9dd254abcb61ef82b3ffab923",
+        "originalRunTag": "product-center/runtime_b1bbe37061ce487f9ed5cd0420a88340",
+        "projectLabel": "projects/coi-chase-desk",
+        "originalSnapshotSha256": "faccacf8a7f5dddd9b4eb840137ee129e4c41d22e216513c5c8bb23e431731e3",
+        "publishedDirectory": false
+      },
+      "counts": {
+        "total": 5,
+        "exploration": 3,
+        "product": 2
+      },
+      "cycles": [
+        {
+          "id": "cycle-44db5a97a9fe42c3be453347ad49d27c",
+          "sequenceNumber": 1,
+          "number": 1,
+          "identityKind": "exploration",
+          "status": "completed",
+          "startedAt": "2026-09-26T23:17:56+08:00",
+          "endedAt": "2026-09-26T23:22:37+08:00",
+          "recordedAt": "2026-09-26T15:22:23.436479+00:00",
+          "sourceReportSha256": "cd6db8f9e02f681c07e410775f43ff52a35103ab3a6113bcc9905fb234dace13"
+        },
+        {
+          "id": "cycle-d9225e029ef04699bf27ee0e75ae9f2b",
+          "sequenceNumber": 2,
+          "number": 2,
+          "identityKind": "exploration",
+          "status": "completed",
+          "startedAt": "2026-09-26T23:23:09+08:00",
+          "endedAt": "2026-09-26T23:27:38+08:00",
+          "recordedAt": "2026-09-26T15:27:21.924236+00:00",
+          "sourceReportSha256": "a10f5085adc1ef494564ba6a9f66d57263a0adb6e61009083c7cc13319b2ec2e"
+        },
+        {
+          "id": "cycle-25744e9d2c81491baf8e7ee9834faa0f",
+          "sequenceNumber": 3,
+          "number": 3,
+          "identityKind": "exploration",
+          "status": "completed",
+          "startedAt": "2026-09-26T23:28:10+08:00",
+          "endedAt": "2026-09-26T23:35:42+08:00",
+          "recordedAt": "2026-09-26T15:35:25.944524+00:00",
+          "sourceReportSha256": "82f24684e66a94e2a27e6e508b20087653de824e7a4127fef4ab3815f247b32f"
+        },
+        {
+          "id": "cycle-8385f74fd9c74ab9b471b01bdb722dc6",
+          "sequenceNumber": 4,
+          "number": 1,
+          "identityKind": "product",
+          "status": "completed",
+          "startedAt": "2026-09-26T23:36:15+08:00",
+          "endedAt": "2026-09-26T23:41:18+08:00",
+          "recordedAt": "2026-09-26T15:40:59.860040+00:00",
+          "sourceReportSha256": "7ddf99112a9c32fbb2b9e4ae8a81e0b47edee0b9aabcd06f7072def52d885e84"
+        },
+        {
+          "id": "cycle-6621082f677d4a759d24652f48a47272",
+          "sequenceNumber": 5,
+          "number": 2,
+          "identityKind": "product",
+          "status": "completed",
+          "startedAt": "2026-09-27T01:05:19+08:00",
+          "endedAt": "2026-09-27T01:11:30+08:00",
+          "recordedAt": "2026-09-26T17:11:15.982924+00:00",
+          "sourceReportSha256": "fd941046558ef89f52cbb146fb4d855eb6782e5216fdbf740bc789e9f845e7f1"
+        }
+      ],
+      "views": [
+        {
+          "language": "en",
+          "overlay": {
+            "file": "presentation/showcase/translations/coi-chase-desk.en.json",
+            "sha256": "a6c91a79d3c5d544c027d02aaed124f6f095b34ebec50332be7fd7c6ce89bacd",
+            "sha256AtCapture": "a6c91a79d3c5d544c027d02aaed124f6f095b34ebec50332be7fd7c6ce89bacd"
+          },
+          "capturedAt": "2026-10-04T09:59:14.334Z",
+          "checks": "passed",
+          "screenshots": [
+            {
+              "file": "presentation/showcase/coi-chase-desk-timeline-en.png",
+              "sha256": "f0cbe06b338b72b0d5df1707170d5ac84035c8411215cfe30da98af60fe6a68c",
+              "image": {
+                "width": 1440,
+                "height": 1000
+              },
+              "fullPage": false,
+              "capturedAt": "2026-10-04T09:59:16.352Z",
+              "viewport": {
+                "width": 1440,
+                "height": 1000
+              }
+            },
+            {
+              "file": "presentation/showcase/coi-chase-desk-timeline-en-mobile.png",
+              "sha256": "e245f3748208a2895868f4f9193e8f39dd27b2b398370f99b37ab29e4c025a74",
+              "image": {
+                "width": 390,
+                "height": 844
+              },
+              "fullPage": false,
+              "capturedAt": "2026-10-04T09:59:16.429Z",
+              "viewport": {
+                "width": 390,
+                "height": 844
+              }
+            },
+            {
+              "file": "presentation/showcase/coi-chase-desk-timeline-en-mobile-full.png",
+              "sha256": "6e76424c65eb5ecaf570b48761e7130ade67c60c4e0fea7b601cf48df12c553a",
+              "image": {
+                "width": 390,
+                "height": 1926
+              },
+              "fullPage": true,
+              "capturedAt": "2026-10-04T09:59:16.544Z",
+              "viewport": {
+                "width": 390,
+                "height": 844
+              }
+            }
+          ],
+          "disclosureChecks": {
+            "defaultExpanded": true,
+            "collapseAfterRefresh": true,
+            "collapseAfterReload": true,
+            "expandAfterRefresh": true
+          },
+          "publishedRefinement": {
+            "source": "examples/coi-chase-desk",
+            "variants": [
+              {
+                "file": "presentation/products/coi-chase-desk-en.png",
+                "viewport": "desktop",
+                "sha256": "bada4344dfcf2ff2174d0df99a1f2ad72224aa4db7d95d3f337ebfcd955c46e5",
+                "href": "/api/product-media/8afe69a9dd254abcb61ef82b3ffab923/refinement-bada4344dfcf2ff2174d0df99a1f2ad72224aa4db7d95d3f337ebfcd955c46e5.png",
+                "width": 1440,
+                "height": 1000
+              },
+              {
+                "file": "presentation/products/coi-chase-desk-en-mobile.png",
+                "viewport": "mobile",
+                "sha256": "1be20a47d04ddd2629f25fd9e56cfba7ee5954284c7ac08fb0f974f4973c88fa",
+                "href": "/api/product-media/8afe69a9dd254abcb61ef82b3ffab923/refinement-1be20a47d04ddd2629f25fd9e56cfba7ee5954284c7ac08fb0f974f4973c88fa.png",
+                "width": 390,
+                "height": 2860
+              }
+            ],
+            "captureSessionAt": "2026-10-01T18:03:15.51Z",
+            "productId": "8afe69a9dd254abcb61ef82b3ffab923",
+            "timeBasis": "Preserved actual capture-session observation; exact per-image capture time retained where recorded.",
+            "language": "en"
+          },
+          "originalRunScreenshot": {
+            "state": "stale",
+            "capturedAt": "2026-09-26T15:34:47.429396+00:00",
+            "resources": [
+              {
+                "href": "/api/product-media/8afe69a9dd254abcb61ef82b3ffab923/ffdc96f996109f50031aa5a737fc1b68ba600b0e2d70cfc8e4f5ca4af1f3d623.png",
+                "sha256": "ffdc96f996109f50031aa5a737fc1b68ba600b0e2d70cfc8e4f5ca4af1f3d623"
+              },
+              {
+                "href": "/api/product-media/8afe69a9dd254abcb61ef82b3ffab923/e4f9689559b4818d3880800e11b56b9bcd83c0411a675c66408a296696838bcb.png",
+                "sha256": "e4f9689559b4818d3880800e11b56b9bcd83c0411a675c66408a296696838bcb"
+              }
+            ],
+            "recordPreserved": true
+          },
+          "timelineCleanupChecks": {
+            "removedLabels": true,
+            "removedDataNotes": true,
+            "diagnosticsOnlyInLog": true
+          },
+          "presentationChanges": {
+            "runtimeState": {
+              "original": "Status unavailable",
+              "displayed": "Ended",
+              "simulated": true
+            },
+            "concurrencyOccupied": {
+              "original": "Status unknown",
+              "displayed": "No",
+              "simulated": true
+            },
+            "readOnlyNoticeHidden": true,
+            "historicalHeaderReplaced": true
+          }
+        },
+        {
+          "language": "zh-CN",
+          "overlay": {
+            "file": "presentation/showcase/translations/coi-chase-desk.zh-CN.json",
+            "sha256": "542a1dd645f25c5cadd41b288261c6f0aadd7ab5cdb79db6d3d31bc9368f897b",
+            "sha256AtCapture": "542a1dd645f25c5cadd41b288261c6f0aadd7ab5cdb79db6d3d31bc9368f897b"
+          },
+          "capturedAt": "2026-10-04T09:59:16.622Z",
+          "checks": "passed",
+          "screenshots": [
+            {
+              "file": "presentation/showcase/coi-chase-desk-timeline-zh-CN.png",
+              "sha256": "921ab6df28a25cc60a8aafd4530776835ad8d78d19044811975ab6f3a8eb9561",
+              "image": {
+                "width": 1440,
+                "height": 1000
+              },
+              "fullPage": false,
+              "capturedAt": "2026-10-04T09:59:18.672Z",
+              "viewport": {
+                "width": 1440,
+                "height": 1000
+              }
+            },
+            {
+              "file": "presentation/showcase/coi-chase-desk-timeline-zh-CN-mobile.png",
+              "sha256": "f9f350b2db895b09b12913eb23e65b27b6d326373a1e9911b8559390d03f2fc0",
+              "image": {
+                "width": 390,
+                "height": 844
+              },
+              "fullPage": false,
+              "capturedAt": "2026-10-04T09:59:18.766Z",
+              "viewport": {
+                "width": 390,
+                "height": 844
+              }
+            },
+            {
+              "file": "presentation/showcase/coi-chase-desk-timeline-zh-CN-mobile-full.png",
+              "sha256": "9545a666917eebc4792e0905aaca441ccd81c6405acb6bb21e82786af9a3ff7b",
+              "image": {
+                "width": 390,
+                "height": 1703
+              },
+              "fullPage": true,
+              "capturedAt": "2026-10-04T09:59:18.877Z",
+              "viewport": {
+                "width": 390,
+                "height": 844
+              }
+            }
+          ],
+          "disclosureChecks": {
+            "defaultExpanded": true,
+            "collapseAfterRefresh": true,
+            "collapseAfterReload": true,
+            "expandAfterRefresh": true
+          },
+          "publishedRefinement": {
+            "source": "examples/coi-chase-desk",
+            "variants": [
+              {
+                "file": "presentation/products/coi-chase-desk-zh.png",
+                "viewport": "desktop",
+                "sha256": "f4a2bb42d5213cf2f17ca19156141ccb206c951bc3453d60a2ff1c62210631b3",
+                "href": "/api/product-media/8afe69a9dd254abcb61ef82b3ffab923/refinement-f4a2bb42d5213cf2f17ca19156141ccb206c951bc3453d60a2ff1c62210631b3.png",
+                "width": 1440,
+                "height": 1000
+              },
+              {
+                "file": "presentation/products/coi-chase-desk-zh-mobile.png",
+                "viewport": "mobile",
+                "sha256": "6c988d1ba57571e50be9e9ce5b0a3757994ba0db7939617f65ec964083b09f58",
+                "href": "/api/product-media/8afe69a9dd254abcb61ef82b3ffab923/refinement-6c988d1ba57571e50be9e9ce5b0a3757994ba0db7939617f65ec964083b09f58.png",
+                "width": 390,
+                "height": 2703
+              }
+            ],
+            "captureSessionAt": "2026-10-01T18:03:15.51Z",
+            "productId": "8afe69a9dd254abcb61ef82b3ffab923",
+            "timeBasis": "Preserved actual capture-session observation; exact per-image capture time retained where recorded.",
+            "language": "zh-CN"
+          },
+          "originalRunScreenshot": {
+            "state": "stale",
+            "capturedAt": "2026-09-26T15:34:47.429396+00:00",
+            "resources": [
+              {
+                "href": "/api/product-media/8afe69a9dd254abcb61ef82b3ffab923/ffdc96f996109f50031aa5a737fc1b68ba600b0e2d70cfc8e4f5ca4af1f3d623.png",
+                "sha256": "ffdc96f996109f50031aa5a737fc1b68ba600b0e2d70cfc8e4f5ca4af1f3d623"
+              },
+              {
+                "href": "/api/product-media/8afe69a9dd254abcb61ef82b3ffab923/e4f9689559b4818d3880800e11b56b9bcd83c0411a675c66408a296696838bcb.png",
+                "sha256": "e4f9689559b4818d3880800e11b56b9bcd83c0411a675c66408a296696838bcb"
+              }
+            ],
+            "recordPreserved": true
+          },
+          "timelineCleanupChecks": {
+            "removedLabels": true,
+            "removedDataNotes": true,
+            "diagnosticsOnlyInLog": true
+          },
+          "presentationChanges": {
+            "runtimeState": {
+              "original": "状态不可用",
+              "displayed": "已结束",
+              "simulated": true
+            },
+            "concurrencyOccupied": {
+              "original": "状态未知",
+              "displayed": "否",
+              "simulated": true
+            },
+            "readOnlyNoticeHidden": true,
+            "historicalHeaderReplaced": true
+          }
+        }
+      ]
+    }
+  ]
+}

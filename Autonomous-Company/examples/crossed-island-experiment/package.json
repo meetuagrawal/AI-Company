@@ -1,0 +1,19 @@
+{
+  "name": "crossed-island-experiment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "本地双人叙事体验《交错岛》及浏览器检查",
+  "scripts": {
+    "start": "python -m http.server 8080 --bind 127.0.0.1",
+    "test:browser": "playwright test",
+    "test:engine": "node --test tests/engine.test.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
+  },
+  "engines": {
+    "node": ">=24.11.1 <25",
+    "pnpm": "12.16.1"
+  },
+  "packageManager": "pnpm@12.16.1"
+}

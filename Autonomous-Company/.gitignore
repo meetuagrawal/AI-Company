@@ -1,0 +1,244 @@
+# ====================
+# OS
+# ====================
+.DS_Store
+Thumbs.db
+
+# ====================
+# IDEs & Editors
+# ====================
+.idea
+*.swp
+*.swo
+*~
+
+# ====================
+# Node.js / JavaScript
+# ====================
+node_modules
+.pnp
+.pnp.js
+
+# Build outputs
+.next
+.open-next
+.wxt
+out
+.out
+dist
+build
+_pagefind
+.wrangler
+
+# Cache
+.turbo
+.cache
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Next.js
+next-env.d.ts
+
+# Vercel
+.vercel
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ====================
+# Python
+# ====================
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+
+# Virtual environments
+venv
+env/
+.venv
+.pyenv
+virtualenv
+
+# Testing & Coverage
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+ci-results/
+*.cover
+*.py,cover
+.hypothesis/
+
+# mypy / type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# pyenv
+.python-version
+
+# ====================
+# Environment Variables
+# ====================
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# ====================
+# Secrets & Credentials
+# ====================
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# ====================
+# Project-specific
+# ====================
+# Session tracking files
+.call_count
+.circuit_breaker_history
+.circuit_breaker_state
+.exit_signals
+.last_reset
+.ralph_session
+.response_analysis
+.claude_session_id
+progress.json
+status.json
+logs/
+
+# Auto-loop state files
+.auto-loop.pid
+.auto-loop-state
+.auto-loop-stop
+.auto-loop-paused
+.auto-loop-budget-paused
+.auto-loop-budget-paused.*
+.auto-loop.env
+.autonomous-company.local
+.autonomous-company/
+.autonomous-company.local.*
+.autonomous-company-migrations/
+.auto-loop-awake.pid
+.auto-loop-awake.stop
+.auto-loop-wsl-anchor.pid
+.auto-loop-wsl-anchor.linux
+.auto-loop-stop-pending
+.auto-loop-wsl-anchor.stop
+memories/consensus.md.bak
+
+# Generated products are independent local Git repositories. The framework only
+# tracks the directory guide and registry metadata.
+projects/*
+!projects/.gitkeep
+!projects/README.md
+!projects/registry.tsv
+!projects/snapog/
+projects/snapog/*
+!projects/snapog/package.json
+!projects/snapog/pnpm-lock.yaml
+!projects/snapog/pnpm-workspace.yaml
+!projects/snapog/.node-version
+!projects/snapog/README.md
+!projects/snapog/tsconfig.json
+!projects/snapog/wrangler.toml
+!projects/snapog/migrations/
+!projects/snapog/sample/
+!projects/snapog/src/
+
+# Human-authorized public snapshots live under examples/. Autonomous output
+# under projects/ stays ignored; the historical tracked SnapOG assets remain.
+
+# Local/private outputs (do not publish)
+AGENTS.md
+CHAT_LOGS.md
+PROJECT.md
+PLAN_*.md
+rewrite_report.md
+projects/**/scripts/pilot-smoke.sh
+scripts/core/cycle-*.sh
+.github/workflows/staging-remote-apply.yml
+/=*
+/口径说明*
+.vscode-test-web
+**/.vitepress/cache
+**/.vitepress/.temp
+**.tmp.md
+product-materials
+AI_RELEASE_RULES.md
+CHECKLIST.md
+Files/PRD.md
+Files/SDD.md
+Files/RELEASE_NOTES.md
+Files/CHANGELOG.md
+Files/CHANGELOG-zh.md
+
+# Release AI internal documents and development artifacts
+CHANGELOG-zh.md
+CHANGELOG.md
+RELEASE_NOTES.md
+node_modules/
+bin/
+# This public CLI entrypoint is source, not a generated binary directory.
+!examples/payment-recovery-audit/bin/
+!examples/payment-recovery-audit/bin/audit.js
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+Archive/
+
+# for codex
+tasks
+
+# ====================
+# Docs & Memory
+# ====================
+# Keep role folders, ignore their generated docs
+docs/*
+!docs/*/
+docs/*/*
+!docs/*/.gitkeep
+!docs/windows-setup.md
+!docs/usage-governance.md
+!docs/runtime-observability.md
+!docs/product-media.md
+!docs/product-cycles.md
+!docs/product-center.md
+!docs/project-isolation.md
+!docs/rename-migration.md
+!docs/mechanism-versions.md
+!docs/curated-products.md
+.autonomous-company-center.json
+# Ignore all memories (keep folder marker only)
+memories/*
+!memories/.gitkeep
+!memories/consensus.template.md
+
+# Shared frontend specification is maintained source.
+!docs/design/UI-UX-SPEC.md
